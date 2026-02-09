@@ -1,7 +1,5 @@
 # Eduardo Braga
 
-Software Engineer at [**@pcm-solucoes**](https://github.com/pcm-solucoes)  
-
 Find me at:
 
 [![Linkedin Badge](https://img.shields.io/badge/-Eduardo%20Braga-000000?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/educbraga/)](https://www.linkedin.com/in/educbraga/) 
